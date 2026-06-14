@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board Using JavaScript</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="addTaskContainer">
+        <input type="text" placeholder="Fill the name..." id="taskInput">
+        <button id="addBtn">Add Task</button>
+    </div>
+
+    <div class="board">
+        <!-- TODO COLUMN -->
+        <div class="column" id="todo">
+            <h3>TO DO</h3>
+            <div class="tasks-container">
+                <div class="task-card" draggable="true" id="task-1">Design Mockups</div>
+                <div class="task-card" draggable="true" id="task-2">Setup Repository</div>
+            </div>
+        </div>
+
+        <!-- IN PROGRESS COLUMN -->
+        <div class="column" id="inprogress">
+            <h3>In Progress</h3>
+            <div class="tasks-container">
+                <div class="task-card" draggable="true" id="task-3">Develop Core Logic</div>
+            </div>
+        </div>
+
+        <!-- DONE COLUMN -->
+        <div class="column" id="done">
+            <h3>DONE</h3>
+            <div class="tasks-container">
+                <div class="task-card" draggable="true" id="task-4">Project Scoping</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
